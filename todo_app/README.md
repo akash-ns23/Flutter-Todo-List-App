@@ -43,25 +43,6 @@ A modern Flutter task manager created for **InternCircle Project 03: App Develop
 
 The learner guide recommends DartPad for Flutter exercises. This full project uses `shared_preferences` for local persistence, so run it locally with Flutter for the complete feature set. To publish a DartPad version, create a separate single-file adaptation without local persistence.
 
-## Project structure
-
-```text
-lib/
-  main.dart
-  models/
-    todo.dart
-  screens/
-    todo_page.dart
-  widgets/
-    task_tile.dart
-test/
-  widget_test.dart
-pubspec.yaml
-analysis_options.yaml
-.gitignore
-README.md
-```
-
 ## How it works
 
 - `Todo` is the task model, containing a unique ID, title, and completion flag.
@@ -81,30 +62,6 @@ README.md
 6. Clear completed tasks and verify the list updates.
 7. Restart the app and confirm tasks remain saved.
 8. Remove all tasks and confirm the empty-state message appears.
-
-## GitHub publication
-
-1. Create a new GitHub repository named `intent-circle-todo-app`.
-2. Extract this ZIP and open a terminal in its root folder.
-3. Run:
-   ```bash
-   git init
-   git add .
-   git commit -m "Build modern Flutter to-do list app"
-   git branch -M main
-   git remote add origin https://github.com/YOUR-USERNAME/intent-circle-todo-app.git
-   git push -u origin main
-   ```
-4. Replace `YOUR-USERNAME` with your GitHub username.
-5. Add a screenshot to the repository if required by your mentor. Do not commit generated build files.
-
-## Project description (under 300 characters)
-
-Daylist is a modern Flutter to-do app for InternCircle Project 03. It lets users add, complete, filter, and delete tasks, tracks remaining work, and saves tasks locally for a clean, reliable daily planning experience.
-
-## Submission notes (under 300 characters)
-
-Test adding five tasks, completing two, deleting one, checking the remaining counter, and verifying the empty state. Submit your GitHub repository link, a screenshot with several tasks, and a brief testing note through the InternCircle My Tasks dashboard.
 
 ## Credits
 
